@@ -1,0 +1,36 @@
+# Build
+build/
+out/
+bin/
+
+# Executables and objects
+*.exe
+*.o
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+x64/
+out/
+
+# IDE
+.vs/
+.idea/
+*.suo
+*.user
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
