@@ -9,7 +9,6 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR})
 # CUDA .cu executables (one per kernel stage)
 add_executable(naive_matmul src/naive_matmul.cu)
 add_executable(coalesced_matmul src/coalesced_matmul.cu)
-add_executable(tiled_matmul src/tiled_matmul.cu)
 add_executable(shared_memory_matmul src/shared_memory_matmul.cu)
 add_executable(register_blocking_matmul src/register_blocking_matmul.cu)
 

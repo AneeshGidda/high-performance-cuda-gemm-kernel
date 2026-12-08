@@ -56,7 +56,7 @@ int main(int argc, char **argv)
 
     float maxError = 0.0f;
     for (int i = 0; i < N; i++) {
-        maxError = std::max(maxError, std::fabs(C[i] - 2048.0f));
+        maxError = std::max(maxError, std::fabs(C[i] - 2.0f * width));
     }
     std::cout << "Max error: " << maxError << "\n";
 
